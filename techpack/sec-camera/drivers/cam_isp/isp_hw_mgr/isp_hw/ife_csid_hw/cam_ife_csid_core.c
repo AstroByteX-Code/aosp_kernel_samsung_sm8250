@@ -23,7 +23,7 @@
 #endif
 
 #include <linux/moduleparam.h>
-static uint cam_csid_force_turbo;
+static uint cam_csid_force_turbo = 1;
 module_param(cam_csid_force_turbo, uint, 0644);
 
 /* Timeout value in msec */

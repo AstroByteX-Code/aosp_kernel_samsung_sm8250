@@ -79,7 +79,7 @@ static int cam_vfe_top_ver3_mux_get_base(struct cam_vfe_top_ver3_priv *top_priv,
 }
 
 #include <linux/moduleparam.h>
-static uint cam_ife_force_turbo;
+static uint cam_ife_force_turbo = 1;
 module_param(cam_ife_force_turbo, uint, 0644);
 
 static int cam_vfe_top_ver3_set_hw_clk_rate(

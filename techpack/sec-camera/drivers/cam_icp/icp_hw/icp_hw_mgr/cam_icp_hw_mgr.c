@@ -1369,7 +1369,7 @@ static bool cam_icp_check_bw_update(struct cam_icp_hw_mgr *hw_mgr,
 }
 
 #include <linux/moduleparam.h>
-static uint cam_icp_force_turbo;
+static uint cam_icp_force_turbo = 1;
 module_param(cam_icp_force_turbo, uint, 0644);
 
 static int cam_icp_update_clk_rate(struct cam_icp_hw_mgr *hw_mgr,
